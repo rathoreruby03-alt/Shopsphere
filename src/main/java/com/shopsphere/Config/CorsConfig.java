@@ -1,3 +1,4 @@
+
 package com.shopsphere.Config;
 
 import org.springframework.context.annotation.Bean;
@@ -18,7 +19,10 @@ public class CorsConfig {
                 new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5174")
+                List.of(
+                        "https://shopsphere-frontend-tau.vercel.app",
+                        "http://localhost:5173"
+                )
         );
 
         configuration.setAllowedMethods(
@@ -27,6 +31,7 @@ public class CorsConfig {
                         "POST",
                         "PUT",
                         "DELETE",
+                        "PATCH",
                         "OPTIONS"
                 )
         );
